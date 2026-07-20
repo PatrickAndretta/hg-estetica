@@ -1,0 +1,92 @@
+:root {
+  --bg: #0a0c0a;
+  --bg-alt: #0d0f0d;
+  --card: #131613;
+  --line: #1e231e;
+  --line-soft: #1a1c1a;
+
+  --green: #12b356;
+  --green-deep: #0c7d3c;
+  --yellow: #ffd400;
+  --whatsapp: #25d366;
+
+  --text: #f2f2f2;
+  --text-soft: #c9c9c9;
+  --muted: #9a9a9a;
+  --muted-dim: #6f6f6f;
+
+  --display: 'Anton', sans-serif;
+  --ui: 'Oswald', sans-serif;
+  --body: 'Barlow', sans-serif;
+
+  --shell: 1300px;
+  --gutter: clamp(20px, 5vw, 64px);
+
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body);
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--green);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--yellow);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 3px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal,
+  .hero-anim {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* sem animação: mantém a primeira foto do hero visível */
+  .hero-slide:first-child {
+    opacity: 1 !important;
+  }
+}
